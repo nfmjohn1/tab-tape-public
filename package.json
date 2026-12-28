@@ -1,0 +1,21 @@
+{
+  "name": "tabtape",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.mjs",
+    "test": "node --test src/music.test.js",
+    "check:share": "node scripts/check-share.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^6.0.1",
+    "@spotify/basic-pitch": "^1.0.1",
+    "@tensorflow/tfjs": "^3.21.0",
+    "@tensorflow/tfjs-backend-wasm": "^3.21.0",
+    "@tonejs/midi": "^2.0.28",
+    "esbuild": "^0.28.2",
+    "fft.js": "^4.0.4",
+    "lucide": "^1.96.0"
+  }
+}

@@ -1,0 +1,39 @@
+name: TabTape
+options:
+  deploymentTarget:
+    iOS: '17.0'
+targets:
+  TabTape:
+    type: application
+    platform: iOS
+    sources:
+      - App.swift
+      - Assets.xcassets
+      - path: ../release/TabTape.html
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.tabtape.publiceditor
+        SWIFT_VERSION: '5.0'
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 0.1.1
+        TARGETED_DEVICE_FAMILY: '1'
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Tab Tape
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen: {}
+        UIUserInterfaceStyle: Dark
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        LSSupportsOpeningDocumentsInPlace: true
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Audio
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [public.audio]
